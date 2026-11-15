@@ -1,0 +1,12 @@
+# Eğitilmiş hafıza dosyaları depoya girmez
+*.crwm
+*.crwm.*
+universal_roots.*
+!api/requirements.txt
+# Derleme ve geçici dosyalar
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+jobs/

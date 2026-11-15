@@ -1,0 +1,18 @@
+# /etc/systemd/system/croow.service
+[Unit]
+Description=Croow CRW5 Python API
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/croow/api
+ExecStart=/var/www/croow/venv/bin/python croow_server.py
+Environment=PYTHONUNBUFFERED=1
+Environment=CROOW_HOST=127.0.0.1
+Environment=CROOW_PORT=8080
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
