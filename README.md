@@ -48,6 +48,11 @@ python egitim/croow_egit.py <foto_klasoru> --hafiza universal_roots.crwm   # haf
 | `deploy/` | nginx ve systemd örnek ayarları |
 | `.github/workflows/` | Her `v*` etiketinde üç sistem için otomatik derleme |
 
+## Teşekkür
+Croow'un geliştirilmesinde Anthropic'in yapay zekâ asistanı Claude'dan
+kodlama desteği alınmıştır. Proje fikri, tasarım kararları ve tüm haklar
+Alper Pektas'a aittir.
+
 ## Lisans
 
 Copyright (C) 2026 Alper Pektas
