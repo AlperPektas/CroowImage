@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Croow — Alper Pektas tarafından Claude yardımı ile geliştirilmiştir.
+# Croow — Alper Pektas tarafından geliştirilmiştir.
 # Copyright (C) 2026  Alper Pektas
 # GNU Affero Genel Kamu Lisansı sürüm 3 ile lisanslıdır; ek koşullar için NOTICE dosyasına bakın.
 import http.server
