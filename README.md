@@ -1,6 +1,6 @@
 # Croow — CroowImage
 
-**Croow — Alper Pektas tarafından geliştirilmiştir.**
+**Croow — Alper Pektas tarafından kurumlardan bağımsız olarak geliştirilmiştir.**
 
 Croow, kendi renk hafızası ve öğrenilmiş piksel yollarıyla çalışan bir görüntü motorudur.
 
